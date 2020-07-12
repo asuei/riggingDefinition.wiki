@@ -6,7 +6,9 @@
 
 >02 00 neck
 
->03 chest shoulder
+>0300 chest
+>0302 shoulder
+>0305 pectoral
 
 >04 arm
 
