@@ -1,12 +1,29 @@
->011 : headwear\
->013 : hair\
->015 head parts (nose, ears horn)
->### 015 head
+>>#### 01100 : headwear
+>>>##### 01110 : hat
+>>>##### 01110 : hairBend
+>>#### 01300 : hair
+>>>##### 01310 : frontHair
+>>>##### 01320 : sideBurn
+>>>##### 01330 : sideHair
+>>>##### 01340 : topHair
+>>>##### 01350 : ponyTail
+>>>##### 01360 : backHair
+>>#### 01400 : headParts
+>>>##### 01410 : ears
+>>>##### 01420 : earring
+>>>##### 01430 : nose
+>>>##### 01450 : horn
+>### 01500 : head
 
->### 025 facial
->##### 02501 lip
->02501 lip
->#### 02550 jaw
+>### 02000 face
+>>#### 021001 eyeLidL
+>>#### 021001 eyeLidR
+>>#### 021001 eyeballL
+>>#### 021002 eyeballR
+>#### 02501 upperLip
+>#### 02501 lowerLip
+>### 02800 jaw
+>#### 02810 lowerTeeth
 
 >### 035 neck
 
