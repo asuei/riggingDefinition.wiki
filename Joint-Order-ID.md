@@ -1,12 +1,16 @@
->0101 : headwear\
->0103 : hair\
->0105 head parts (nose, ears horn)\
->0107 head\
->0109  facial
+>011 : headwear\
+>013 : hair\
+>015 head parts (nose, ears horn)
+>### 015 head
 
->02 00 neck
+>### 025 facial
+>##### 02501 lip
+>02501 lip
+>#### 02550 jaw
 
->0300 chest
+>### 035 neck
+
+>### 045 chest
 >0302 shoulder
 >0305 pectoral
 
