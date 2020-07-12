@@ -1,4 +1,4 @@
-A headwear
+A headwear\n
 B hair
 C head parts
 D head
