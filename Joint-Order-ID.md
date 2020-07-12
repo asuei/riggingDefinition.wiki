@@ -15,49 +15,80 @@
 >>>##### 01450 : horn
 >### 01500 : head
 
->### 02000 face
+>### 02000 : face
 >>#### 021001 eyeLidL
 >>#### 021001 eyeLidR
 >>#### 021001 eyeballL
 >>#### 021002 eyeballR
 >#### 02501 upperLip
 >#### 02501 lowerLip
->### 02800 jaw
+>>#### 02800 jaw
 >#### 02810 lowerTeeth
 
->### 035 neck
+>### 03500 : neck
 
->### 045 chest
->0302 shoulder
->0305 pectoral
+>### 04200 : chest
+>>>##### 04600 pectoralAL
+>>>##### 04600 pectoralBL
 
->04 arm
+>### 05500 shoulderL, clavicleL
+>>>##### 05810 shoulderPadL
 
->05 hand finger
+>### 06600 shoulderR, clavicleR
 
->06 extraArm
+>### 07220 armL, upperarmL, shoulderL
+>>#### 07250 elbowL, forearmL
 
->07 extraHand
+>### 08200 wristL
+>>#### 08400 thumb0L
+>>#### 08410 thumb1L
+>>#### 08420 thumb2L
+>>#### 08500 index0L
+>>#### 08510 index1L
+>>#### 08520 index2L
+>>#### 08530 index3L
+>>#### 08600 middle0L
+>>#### 08610 middle1L
+>>#### 08620 middle2L
+>>#### 08630 middle3L
+>>#### 08700 ring0L
+>>#### 08710 ring1L
+>>#### 08720 ring2L
+>>#### 08730 ring3L
+>>#### 08800 little0L
+>>#### 08810 little1L
+>>#### 08820 little2L
+>>#### 08830 little3L
 
->08 wing
+>### 09200 extraArmL
 
->10 waist
+>### 10200 extraHandL
 
->11 pelvis
+>### 11000 wingRootL
 
->12 leg
+>>#### 12300 spine2
+>>#### 12400 spine1
+>>#### 12500 waist, spine0
+>### 13600 root
 
->13 foot
+>### 13200 pelvis
 
->14 extraLeg
+>### 14220 legL, hipL, thighL
+>>#### 14260 kneeL, shankL
 
->15 extraFoot
+>### 15200 footL, ankleL
+>>#### 15450 ballLm,toeL
+>>>##### 15500 bigToeL
+
+>### 16200 extraLeg, extraHipL
+
+>### 17200 extraFootL, extraAnkleL
 
 ----
 
->24 arm opposite
+>### 27220 armR
 
->25 hand finger  opposite
+>### 27220 handR
 
 >26 extraArm  opposite
 
