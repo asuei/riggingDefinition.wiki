@@ -86,24 +86,24 @@
 
 ----
 
->### 27220 armR
+>### 57220 armR, upperarmR, shoulderR
 
->### 27220 handR
+>### 58220 wristR
 
->26 extraArm  opposite
+>### 59200 extraArmR
 
->27 extraHand  opposite
+>### 60200 extraHandR
 
->28 wing  opposite
+>### 61100 wingRootR
 
->32 leg  opposite
+>### 64220 legR, hipR, thighR
 
->33 foot  opposite
+>### 65200 footR, ankleR
 
->34 extraLeg  opposite
+>### 66200 extraLegR
 
->35 extraFoot  opposite
+>### 67200 extraFootR
 
 ----
 
->40 equitment
+>### 80000 equitment
