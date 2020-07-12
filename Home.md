@@ -1,7 +1,3 @@
-
-
-
-
 >0101 : headwear\
 >0103 : hair\
 >0105 head parts (nose, ears horn)\
