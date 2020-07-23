@@ -36,10 +36,21 @@
 
 >### 06600 shoulderR, clavicleR
 
->### 07220 armL, upperarmL, shoulderL
->>#### 07250 elbowL, forearmL
+>### 07200 upperarmL, shoulderL
+>>#### 07250 upperarmTwist0L, shoulderTwist0L
+>>#### 07260 upperarmTwist1L, shoulderTwist1L
+>>#### 07270 upperarmTwist2L, shoulderTwist2L
+>>#### 07280 upperarmTwist3L, shoulderTwist3L
+>>#### 07290 upperarmTwist4L, shoulderTwist4L
+>>>##### 07500 elbowOutL
+>### 07700 elbowL, forearmL
+>>#### 07750 elbowTwist0L, forearmTwist0L, wristTwist0L
+>>#### 07760 elbowTwist1L, forearmTwist1L, wristTwist1L
+>>#### 07770 elbowTwist2L, forearmTwist2L, wristTwist2L
+>>#### 07780 elbowTwist3L, forearmTwist3L, wristTwist3L
+>>#### 07790 elbowTwist4L, forearmTwist4L, wristTwist4L
 
->### 08200 wristL
+>### 08200 wristL, handL
 >>#### 08400 thumb0L
 >>#### 08410 thumb1L
 >>#### 08420 thumb2L
@@ -68,13 +79,28 @@
 
 >>#### 12300 spine2
 >>#### 12400 spine1
+>>>##### 12450 abdominal
 >>#### 12500 waist, spine0
 >### 13600 root
 
 >### 13200 pelvis
+>>#### 13500 pelvisL
+>>#### 13800 pelvisR
 
->### 14220 legL, hipL, thighL
->>#### 14260 kneeL, shankL
+>### 14200 hipL, thighL
+>>#### 14250 hipTwist0L, thighTwist0L
+>>#### 14260 hipTwist1L, thighTwist1L
+>>#### 14270 hipTwist2L, thighTwist2L
+>>#### 14280 hipTwist3L, thighTwist3L
+>>#### 14290 hipTwist4L, thighTwist4L
+>>>##### 14500 kneeOutL
+>### 14700 kneeL, shankL
+>>#### 14750 kneeTwist0L, shankTwist0L, ankleTwist0L
+>>#### 14760 kneeTwist0L, shankTwist0L, ankleTwist0L
+>>#### 14770 kneeTwist0L, shankTwist0L, ankleTwist0L
+>>#### 14780 kneeTwist0L, shankTwist0L, ankleTwist0L
+>>#### 14790 kneeTwist0L, shankTwist0L, ankleTwist0L
+
 
 >### 15200 footL, ankleL
 >>#### 15450 ballLm,toeL
