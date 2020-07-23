@@ -25,16 +25,21 @@
 >>#### 02800 jaw
 >#### 02810 lowerTeeth
 
+>>#### 03410 : neck9 ?
+>##### 03490 : neck1 ?
 >### 03500 : neck
+>>>##### 03600 : sternocleidomastoidL
 
 >### 04200 : chest
+>>#### 04400 : breastL
 >>>##### 04600 pectoralAL
 >>>##### 04600 pectoralBL
 
->### 05500 shoulderL, clavicleL
+>>#### 05100 shoulderIkL, clavicleIkL
+>### 05200 shoulderL, clavicleL
 >>>##### 05810 shoulderPadL
 
->### 06600 shoulderR, clavicleR
+>### 06200 shoulderR, clavicleR
 
 >### 07200 upperarmL, shoulderL
 >>#### 07250 upperarmTwist0L, shoulderTwist0L
