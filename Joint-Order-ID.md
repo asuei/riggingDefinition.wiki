@@ -98,15 +98,24 @@
 >>#### 14270 hipTwist2L, thighTwist2L
 >>#### 14280 hipTwist3L, thighTwist3L
 >>#### 14290 hipTwist4L, thighTwist4L
+>>>##### 14350 rectusFemorisL
+
+>>>##### 14425 bicepsFemorisL
+
 >>>##### 14500 kneeOutL
+>>>##### 14505 kneeInAL
+>>>##### 14510 kneeInBL
+
 >### 14700 kneeL, shankL
+>>#### 14710 shankL, offsetKneeL
 >>#### 14750 kneeTwist0L, shankTwist0L, ankleTwist0L
 >>#### 14760 kneeTwist0L, shankTwist0L, ankleTwist0L
 >>#### 14770 kneeTwist0L, shankTwist0L, ankleTwist0L
 >>#### 14780 kneeTwist0L, shankTwist0L, ankleTwist0L
 >>#### 14790 kneeTwist0L, shankTwist0L, ankleTwist0L
 
-
+>>>##### 15010 ankleFrontFixL
+>>>##### 15015 ankleBackFixL
 >### 15200 footL, ankleL
 >>#### 15450 ballLm,toeL
 >>>##### 15500 bigToeL
