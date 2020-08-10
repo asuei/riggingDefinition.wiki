@@ -37,6 +37,7 @@
 
 >>#### 05100 shoulderIkL, clavicleIkL
 >### 05200 shoulderL, clavicleL
+>>>##### 05400~10 deltoidL
 >>>##### 05810 shoulderPadL
 
 >### 06200 shoulderR, clavicleR
@@ -47,14 +48,22 @@
 >>#### 07270 upperarmTwist2L, shoulderTwist2L
 >>#### 07280 upperarmTwist3L, shoulderTwist3L
 >>#### 07290 upperarmTwist4L, shoulderTwist4L
+>>>##### 07400 bicepsAL
+>>>##### 07410 bicepsBL
 >>>##### 07500 elbowOutL
+>>>##### 07505 elbowInUpL
+>>>##### 07510 elbowInDnL
 >### 07700 elbowL, forearmL
 >>#### 07750 elbowTwist0L, forearmTwist0L, wristTwist0L
 >>#### 07760 elbowTwist1L, forearmTwist1L, wristTwist1L
 >>#### 07770 elbowTwist2L, forearmTwist2L, wristTwist2L
 >>#### 07780 elbowTwist3L, forearmTwist3L, wristTwist3L
 >>#### 07790 elbowTwist4L, forearmTwist4L, wristTwist4L
+>>>##### 07900 elbowEndUpL
+>>>##### 07905 elbowEndDnL
 
+>>>##### 08100 wristUpL
+>>>##### 08105 wristDnL
 >### 08200 wristL, handL
 >>#### 08400 thumb0L
 >>#### 08410 thumb1L
