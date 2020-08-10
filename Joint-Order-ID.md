@@ -31,13 +31,14 @@
 >>>##### 03600 : sternocleidomastoidL
 
 >### 04200 : chest
->>#### 04400 : breastL
->>>##### 04600 pectoralAL
->>>##### 04600 pectoralBL
+>>>##### 04400 pectoralL (胸肌)
+>>#### 04500 : breastL
 
 >>#### 05100 shoulderIkL, clavicleIkL
 >### 05200 shoulderL, clavicleL
->>>##### 05400~10 deltoidL
+>>>##### 05400 trapezius (斜方肌)
+>>>##### 05420 deltoidL (三角肌)
+>>>##### 05440 latissimusDorsiL (背闊肌)
 >>>##### 05810 shoulderPadL
 
 >### 06200 shoulderR, clavicleR
@@ -48,8 +49,9 @@
 >>#### 07270 upperarmTwist2L, shoulderTwist2L
 >>#### 07280 upperarmTwist3L, shoulderTwist3L
 >>#### 07290 upperarmTwist4L, shoulderTwist4L
->>>##### 07400 bicepsAL
+>>>##### 07400 bicepsAL (二頭肌、肱二頭肌)
 >>>##### 07410 bicepsBL
+>>>##### 07420 tricepsBrachiiL (三頭肌、肱三頭肌、上腕三頭筋)
 >>>##### 07500 elbowOutL
 >>>##### 07505 elbowInUpL
 >>>##### 07510 elbowInDnL
