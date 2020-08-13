@@ -55,6 +55,8 @@
 >>>##### 07500 elbowOutL
 >>>##### 07505 elbowInUpL
 >>>##### 07510 elbowInDnL
+>>>##### 07600 ulnaL
+>>>##### 07610 brachioradialisL (肱撓肌)
 >### 07700 elbowL, forearmL
 >>#### 07750 elbowTwist0L, forearmTwist0L, wristTwist0L
 >>#### 07760 elbowTwist1L, forearmTwist1L, wristTwist1L
